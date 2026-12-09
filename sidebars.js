@@ -79,6 +79,7 @@ module.exports = {
       label: 'Integrations',
       items: [
         'integrate_with_jira',
+        'jira_forge_migration',
         'integrate_with_github',
         'integrate_with_slack',
         'defect_management',
